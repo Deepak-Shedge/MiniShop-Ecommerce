@@ -1,0 +1,16 @@
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/bin/Debug/net10.0/MiniShop.Application.deps.json
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/bin/Debug/net10.0/MiniShop.Application.dll
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/bin/Debug/net10.0/MiniShop.Application.pdb
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/bin/Debug/net10.0/MiniShop.Domain.dll
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/bin/Debug/net10.0/MiniShop.Domain.pdb
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.csproj.AssemblyReference.cache
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.AssemblyInfoInputs.cache
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.AssemblyInfo.cs
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.csproj.CoreCompileInputs.cache
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.sourcelink.json
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.F363EBC7.Up2Date
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.dll
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/refint/MiniShop.Application.dll
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/MiniShop.Application.pdb
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Application/obj/Debug/net10.0/ref/MiniShop.Application.dll

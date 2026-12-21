@@ -1,0 +1,12 @@
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/bin/Debug/net10.0/MiniShop.Domain.deps.json
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/bin/Debug/net10.0/MiniShop.Domain.dll
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/bin/Debug/net10.0/MiniShop.Domain.pdb
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.AssemblyInfoInputs.cache
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.AssemblyInfo.cs
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.csproj.CoreCompileInputs.cache
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.sourcelink.json
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.dll
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/refint/MiniShop.Domain.dll
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/MiniShop.Domain.pdb
+/Users/deepak/ASP.Net_Core_project/MiniShop-Ecommerce/MiniShop-Ecommerce/Backend/MiniShop.Domain/obj/Debug/net10.0/ref/MiniShop.Domain.dll
